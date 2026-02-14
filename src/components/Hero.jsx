@@ -31,8 +31,9 @@ const Hero = () => {
           </h1>
 
           <p className="text-slate-400 text-lg md:text-xl max-w-xl mb-8 leading-relaxed font-light">
-            I'm <span className="text-white font-medium">Vaishnavi Pawar</span>, seeking a challenging position as a
-            Frontend Web Developer. I focus on clean code and even cleaner user interfaces.
+            I'm <span className="text-white font-medium">Vaishnavi Pawar</span>, a dedicated Frontend Developer 
+             with strong understanding of responsive design, component-based architecture, andAPI integration.
+             Focused on performance optimization, clean code practices, and building scalable user interfaces.
           </p>
         </div>
 
@@ -81,7 +82,7 @@ const Hero = () => {
             <h4 className="text-white text-2xl font-bold">Full Stack Solutions</h4>
             <p className="text-slate-400 font-light">Specialized in responsive & accessible websites.</p>
           </div>
-          <div className="text-emerald-400 text-5xl font-black opacity-40 italic group-hover:opacity-100 transition-opacity">2025</div>
+          <div className="text-emerald-400 text-5xl font-black opacity-40 italic group-hover:opacity-100 transition-opacity">2026</div>
         </div>
 
       </div>

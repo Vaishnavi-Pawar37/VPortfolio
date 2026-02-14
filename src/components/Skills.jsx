@@ -89,6 +89,7 @@ const Skills = () => {
           <div className="flex items-center gap-4">
              <Cpu size={20} className="text-emerald-500" />
              <p className="text-slate-400 text-sm">Currently learning: <span className="text-white font-mono">Python</span></p>
+             <p className="text-slate-400 text-sm"> <span className="text-white font-mono">AI</span></p>
           </div>
           <Globe size={18} className="text-slate-600 animate-spin-slow" />
         </motion.div>

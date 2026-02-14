@@ -3,19 +3,19 @@ import { Briefcase, Calendar, MapPin, CheckCircle2, Award, Clock } from 'lucide-
 
 const Internship = () => {
   const experiences = [
-    {
-      company: "Shamgar Software Solution",
-      role: "Web Programming Intern",
-      duration: "13 Nov 2025 - Present", // Currently Pursuing
-      location: "Remote",
-      isPursuing: true,
-      highlights: [
-        "Working on MERN stack development for scalable web applications.",,
-        "Collaborating with senior developers to implement real-time features and improve application functionality.",
-        "Learning AWS Cloud fundamentals such as EC2, S3, IAM security, and SageMaker basics."
-      ],
-      skills: ["React", "Node.js", "Tailwind CSS", "JavaScript","HTML/CSS","MySQL","Bootstrap"]
-    },
+    // {
+    //   company: "Shamgar Software Solution",
+    //   role: "Web Programming Intern",
+    //   duration: "13 Nov 2025 - Present", // Currently Pursuing
+    //   location: "Remote",
+    //   isPursuing: true,
+    //   highlights: [
+    //     "Working on MERN stack development for scalable web applications.",,
+    //     "Collaborating with senior developers to implement real-time features and improve application functionality.",
+    //     "Learning AWS Cloud fundamentals such as EC2, S3, IAM security, and SageMaker basics."
+    //   ],
+    //   skills: ["React", "Node.js", "Tailwind CSS", "JavaScript","HTML/CSS","MySQL","Bootstrap"]
+    // },
     {
       company: "CODETECH IT SOLUTION PVT .LTD",
       role: "Frontend Developer Intern",
@@ -67,14 +67,14 @@ const Internship = () => {
                 }`}
               >
                 {/* Pursuing Badge */}
-                {exp.isPursuing && (
+                {/* {exp.isPursuing && (
                   <div className="absolute top-0 right-0 px-6 py-2 bg-emerald-500/10 border-b border-l border-emerald-500/20 rounded-bl-2xl">
                     <span className="flex items-center gap-2 text-emerald-400 text-[10px] font-mono uppercase tracking-tighter">
                       <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
                       Currently Pursuing
                     </span>
                   </div>
-                )}
+                )} */}
 
                 <div className="flex flex-col md:flex-row md:items-start justify-between gap-6 mb-8">
                   <div>
@@ -138,11 +138,11 @@ const Internship = () => {
                   <div className="text-3xl font-bold text-white">01</div>
                   <div className="text-[10px] text-slate-500 uppercase">Completed</div>
                 </div>
-                <div className="w-[1px]h-10 bg-slate-800 mt-2" />
+                {/* <div className="w-[1px]h-10 bg-slate-800 mt-2" />
                 <div className="text-center">
                   <div className="text-3xl font-bold text-emerald-500">01</div>
                   <div className="text-[10px] text-slate-500 uppercase">Ongoing</div>
-                </div>
+                </div> */}
               </div>
 
               <p className="text-slate-400 text-sm leading-relaxed px-4">
@@ -150,7 +150,7 @@ const Internship = () => {
               </p>
             </motion.div>
 
-            <motion.div 
+            {/* <motion.div 
               whileHover={{ y: -5 }}
               className="p-8 rounded-[2.5rem] bg-slate-900/40 border border-slate-800 flex flex-col items-center justify-center text-center"
             >
@@ -160,7 +160,7 @@ const Internship = () => {
               <a href="#contact" className="w-full py-3 bg-emerald-500 text-black font-bold rounded-xl text-xs hover:bg-emerald-400 transition-all">
                 Get in Touch
               </a>
-            </motion.div>
+            </motion.div> */}
           </div>
 
         </div>

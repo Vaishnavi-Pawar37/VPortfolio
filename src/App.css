@@ -40,3 +40,14 @@
 .read-the-docs {
   color: #888;
 }
+
+html {
+  scroll-behavior: smooth;
+  /* This prevents the fixed navbar from covering your section titles */
+  scroll-padding-top: 5rem; 
+}
+
+/* Optional: Prevent scrolling when mobile menu is open */
+body.menu-open {
+  overflow: hidden;
+}

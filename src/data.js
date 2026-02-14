@@ -39,6 +39,6 @@ export const projects = [
     image: "project9.png",
     description: "I have created full portfolio website.",
     tags: ["React.js", "TailwindCSS", "Bootstrap", "Node.js","Express","MYSQL"],
-    github: "https://github.com/Vaishnavi-Pawar37/KRUSHI"
+    github: "https://github.com/Vaishnavi-Pawar37/MyPortfolio"
   }
 ];
