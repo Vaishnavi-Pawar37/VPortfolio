@@ -32,7 +32,7 @@ const Hero = () => {
 
           <p className="text-slate-400 text-lg md:text-xl max-w-xl mb-8 leading-relaxed font-light">
             I'm <span className="text-white font-medium">Vaishnavi Pawar</span>, an aspiring Software Developer
-            with expertise in HTML, CSS, JavaScript, Bootstrap, React.js, Node.js, Python, and MySQL. Passionate 
+            with expertise in HTML, CSS, JavaScript, Bootstrap, React.js, Node.js, Core Java, OOP Concept Python, and MySQL. Passionate 
             about developing responsive, scalable, and user-friendly web applications while continuously learning 
             modern technologies.
           </p>
@@ -63,7 +63,7 @@ const Hero = () => {
         >
           <h4 className="text-slate-500 font-bold uppercase text-xs tracking-[0.2em] mb-4">Core Stack</h4>
           <div className="flex flex-wrap gap-2">
-            {['HTML', 'CSS', 'JavaScript', 'React.js','Node.js','Python','MySQL'].map(tag => (
+            {['HTML', 'CSS', 'JavaScript', 'React.js','Node.js','Python', 'Core Java', 'MySQL'].map(tag => (
               <span key={tag} className="px-3 py-1 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs rounded-full">
                 {tag}
               </span>
