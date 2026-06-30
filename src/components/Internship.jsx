@@ -6,11 +6,11 @@ const Internship = () => {
     {
       company: "Shamgar Software Solution",
       role: "Web Programming Intern",
-      duration: "13 Nov 2025 - Present", // Currently Pursuing
+      duration: "13 Nov 2025 - 13 May 2026", 
       location: "Remote",
-      isPursuing: true,
+      isPursuing: false, 
       highlights: [
-        "Working on MERN stack development for scalable web applications.",,
+        "Working on MERN stack development for scalable web applications.",
         "Collaborating with senior developers to implement real-time features and improve application functionality.",
         "Learning AWS Cloud fundamentals such as EC2, S3, IAM security, and SageMaker basics."
       ],
@@ -19,7 +19,7 @@ const Internship = () => {
     {
       company: "CODETECH IT SOLUTION PVT .LTD",
       role: "Frontend Developer Intern",
-      duration: "10 July 2025 - 10 Aug 2025", // Completed
+      duration: "10 July 2025 - 10 Aug 2025",
       location: "Remote",
       isPursuing: false,
       highlights: [
@@ -43,9 +43,9 @@ const Internship = () => {
             viewport={{ once: true }}
             className="flex items-center gap-2 mb-4"
           >
-            <div className="h-[1px]w-8 bg-emerald-500"></div>
+            <div className="h-px w-8 bg-emerald-500"></div>
             <span className="text-emerald-400 font-mono text-xs uppercase tracking-widest">
-              04.Career Timeline
+              04. Career Timeline
             </span>
           </motion.div>
           <h3 className="text-4xl md:text-5xl font-bold text-white tracking-tight">
@@ -123,7 +123,8 @@ const Internship = () => {
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
-              className="p-8 rounded-[2.5rem] bg-gradient-to-brfrom-emerald-500/10 via-slate-900/40 to-transparent border border-emerald-500/20 flex flex-col items-center justify-center text-center h-fullmin-h-[350px]"
+              /* FIXED: min-h-[350px] changed to min-h-87.5 */
+              className="p-8 rounded-[2.5rem] bg-linear-to-br from-emerald-500/10 via-slate-900/40 to-transparent border border-emerald-500/20 flex flex-col items-center justify-center text-center h-full min-h-87.5"
             >
               <div className="relative mb-6">
                  <Award className="text-emerald-400" size={48} />
@@ -135,13 +136,8 @@ const Internship = () => {
               
               <div className="flex gap-4 mb-6">
                 <div className="text-center">
-                  <div className="text-3xl font-bold text-white">01</div>
+                  <div className="text-3xl font-bold text-white">02</div>
                   <div className="text-[10px] text-slate-500 uppercase">Completed</div>
-                </div>
-                <div className="w-[1px]h-10 bg-slate-800 mt-2" />
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-emerald-500">01</div>
-                  <div className="text-[10px] text-slate-500 uppercase">Ongoing</div>
                 </div>
               </div>
 
@@ -157,7 +153,7 @@ const Internship = () => {
               <Clock className="text-slate-500 mb-3" size={20} />
               <p className="text-white font-medium text-sm">Open to Roles</p>
               <p className="text-slate-500 text-[10px] mb-4 uppercase tracking-widest">Early 2026 Grad</p>
-              <a href="#contact" className="w-full py-3 bg-emerald-500 text-black font-bold rounded-xl text-xs hover:bg-emerald-400 transition-all">
+              <a href="#contact" className="w-full py-3 bg-emerald-500 text-black font-bold rounded-xl text-xs hover:bg-emerald-400 transition-all text-center">
                 Get in Touch
               </a>
             </motion.div>

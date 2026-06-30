@@ -13,20 +13,20 @@ export const projects = [
     tags: ["React.js", "CSS", "Bootstrap","MySQL"],
     github: "https://github.com/Vaishnavi-Pawar37/VirtualwallDecor"
   },
-  {
-    title: "Quiz App",
-    image: "project2.png",
-    description: "I created the basic quiz application site.",
-    tags: ["HTML", "CSS", "Bootstrap"],
-    github: "https://github.com/Vaishnavi-Pawar37/Quiz-app"
-  },
-  {
-    title: "Hotel Booking Site",
-    image: "project4.png",
-    description: "I created the frontend of hotel booking website.",
-    tags: ["React.js", "CSS", "Bootstrap"],
-    github: "https://github.com/Vaishnavi-Pawar37/hotel-booking-dashboard"
-  },
+  // {
+  //   title: "Quiz App",
+  //   image: "project2.png",
+  //   description: "I created the basic quiz application site.",
+  //   tags: ["HTML", "CSS", "Bootstrap"],
+  //   github: "https://github.com/Vaishnavi-Pawar37/Quiz-app"
+  // },
+  // {
+  //   title: "Hotel Booking Site",
+  //   image: "project4.png",
+  //   description: "I created the frontend of hotel booking website.",
+  //   tags: ["React.js", "CSS", "Bootstrap"],
+  //   github: "https://github.com/Vaishnavi-Pawar37/hotel-booking-dashboard"
+  // },
   {
     title: "Krushi Mitra",
     image: "project7.png",

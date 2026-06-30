@@ -24,16 +24,17 @@ const Hero = () => {
           </div>
 
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight">
-            Frontend<br />
+            Software<br />
             <span className="bg-linear-to-r from-emerald-400 via-teal-300 to-sky-400 bg-clip-text text-transparent">
-              Web Developer.
+              Developer Intern.
             </span>
           </h1>
 
           <p className="text-slate-400 text-lg md:text-xl max-w-xl mb-8 leading-relaxed font-light">
-            I'm <span className="text-white font-medium">Vaishnavi Pawar</span>, a dedicated Frontend Developer 
-             with strong understanding of responsive design, component-based architecture, andAPI integration.
-             Focused on performance optimization, clean code practices, and building scalable user interfaces.
+            I'm <span className="text-white font-medium">Vaishnavi Pawar</span>, an aspiring Software Developer
+            with expertise in HTML, CSS, JavaScript, Bootstrap, React.js, Node.js, Python, and MySQL. Passionate 
+            about developing responsive, scalable, and user-friendly web applications while continuously learning 
+            modern technologies.
           </p>
         </div>
 
@@ -62,7 +63,7 @@ const Hero = () => {
         >
           <h4 className="text-slate-500 font-bold uppercase text-xs tracking-[0.2em] mb-4">Core Stack</h4>
           <div className="flex flex-wrap gap-2">
-            {['HTML', 'CSS', 'JavaScript', 'React.js'].map(tag => (
+            {['HTML', 'CSS', 'JavaScript', 'React.js','Node.js','Python','MySQL'].map(tag => (
               <span key={tag} className="px-3 py-1 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs rounded-full">
                 {tag}
               </span>
@@ -79,10 +80,10 @@ const Hero = () => {
           className="lg:col-span-2 p-8 rounded-[2.5rem] bg-linear-to-br from-emerald-500/10 to-transparent border border-emerald-500/20 flex items-center justify-between group hover:scale-[1.01] transition-transform duration-500"
         >
           <div>
-            <h4 className="text-white text-2xl font-bold">Full Stack Solutions</h4>
-            <p className="text-slate-400 font-light">Specialized in responsive & accessible websites.</p>
+            <h4 className="text-white text-2xl font-bold">Software Developer Intern</h4>
+            <p className="text-slate-400 font-light">Developing responsive web applications using modern frontend and backend technologies.</p>
           </div>
-          <div className="text-emerald-400 text-5xl font-black opacity-40 italic group-hover:opacity-100 transition-opacity">2026</div>
+          {/* <div className="text-emerald-400 text-5xl font-black opacity-40 italic group-hover:opacity-100 transition-opacity">2026</div> */}
         </div>
 
       </div>
